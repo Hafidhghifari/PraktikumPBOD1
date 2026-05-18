@@ -12,7 +12,6 @@ public class Main {
         // Kamus Lokal
 
         Datum<Kucing> d1;
-
         Datum<Kucing> d2;
 
         Datum<Anabul> d3;
